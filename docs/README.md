@@ -2,15 +2,17 @@
 
 Welcome to the OctoAcme Project Management documentation hub. This directory contains standardized guidance for running cross-functional projects, from initiation through closure. Use this README as your single source of truth for finding the process documents, understanding when to use them, and how to contribute updates.
 
-## Project Lifecycle Overview
+## Brief overview of OctoAcme project management processes
 
-OctoAcme projects follow a structured five-phase lifecycle:
+OctoAcme follows an iterative, outcome-focused project management approach composed of five main phases:
 
-1. Initiation — Validate the business need and align stakeholders
-2. Planning — Break work into shippable increments, identify dependencies and risks
-3. Execution & Tracking — Deliver value iteratively with day-to-day tracking and quality gates
-4. Release & Deployment — Deploy safely with verification and rollback plans
-5. Retrospective & Continuous Improvement — Capture learnings and drive improvements
+- Initiation: Validate the problem, confirm stakeholders, and create a concise one-pager with success metrics.
+- Planning: Break approved work into prioritized backlog items, estimate scope, identify dependencies, and document a release plan.
+- Execution & Tracking: Implement work through short iterations with daily standups, CI-backed PR workflow, QA gating, and regular demos.
+- Release & Deployment: Prepare releases with pre-release checks, automated deployments where possible, smoke tests, and rollback plans.
+- Retrospective & Continuous Improvement: Run retrospectives after milestones to capture actionable improvements and track them to completion.
+
+Each phase includes clear artifacts, checklists, and acceptance criteria to ensure consistency and repeatability.
 
 ## Core Documentation
 
@@ -61,4 +63,4 @@ To propose additions or changes to these documents:
 
 ---
 
-If you'd like, I can create this README file in docs/ now and reference the issue #2 that requested it.
+This PR links the README to issue #2.
