@@ -75,7 +75,32 @@ Project Managers coordinate delivery activities, manage schedules, risks, and co
 
 ---
 
-## How these personas are used in the exercise
-- Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
-- Each persona can be used as a persona prompt for Copilot Spaces to shape role-specific guidance.
+## Additional Personas (proposed additions)
 
+These roles commonly participate in delivery for cross-team work, releases, and operational needs. Adding them clarifies ownership and reduces handoff friction.
+
+- Technical Program Manager (TPM)
+  - Responsibilities: Coordinate cross-team timelines, manage complex dependencies, maintain program-level risk register, facilitate cross-functional runbooks for integrations.
+  - Interactions: Works closely with PM (scheduling, dependency resolution), Product (alignment on priorities), Engineering Managers (capacity and delivery trade-offs), and Release Engineer (release coordination).
+
+- Engineering Manager (EM)
+  - Responsibilities: People management, capacity planning, technical debt prioritization, maintain engineering quality standards.
+  - Interactions: Partners with PM for sprint commitments, supports Developers on delivery and reviews, escalates staffing or technical-blocker concerns to TPM/PM.
+
+- UX Researcher / Designer
+  - Responsibilities: Lead user research, produce design artifacts, validate assumptions with users, ensure usability acceptance criteria.
+  - Interactions: Partners with Product Manager to define measurable outcomes, hands off designs to Developers, participates in acceptance reviews.
+
+- Release Engineer / Platform Engineer
+  - Responsibilities: Maintain CI/CD pipelines, author and verify release playbooks, automate rollout and rollback procedures, monitor deployments.
+  - Interactions: Coordinates with PM for deployment windows, supports Developers and QA during release, notifies Support on post-release monitoring.
+
+- Support Lead / Customer Operations
+  - Responsibilities: Triage customer-facing issues, maintain runbooks for common incidents, surface patterns to the product team.
+  - Interactions: Works with PM/Product and Engineering on incident triage, provides customer impact context for prioritization.
+
+- Data Analyst / Insights Partner
+  - Responsibilities: Define event instrumentation needs, produce dashboards for success metrics, validate experiments and outcomes.
+  - Interactions: Works with Product to define measurable success criteria, with Developers on instrumentation, and with PM on reporting cadence.
+
+Include short examples of responsibilities and a one-line interaction map for each persona to make the roles actionable.
